@@ -1,6 +1,10 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD54F,35:FFB300,65:FF7043,100:E53935&height=170&section=header&text=ASEEM%20SINGH%20GAUR&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Sunset Glow Header"/>
+  <img src="./banner-clean.png" width="100%" alt="Aseem Singh Gaur - Now Streaming">
+</p>
+<p align="center">
+  <a href="https://github.com/aseem004"><img src="./view.png" width="171" alt="View profile"></a>
+  <a href="## My Repositories"><img src="./more.png" width="157" alt="More info"></a>
 </p>
 
 
